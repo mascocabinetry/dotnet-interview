@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "+Yf0E49nf0w=",
+  "success": true,
+  "projectFilePath": "/Users/liv-dduclo4-lt/Code/library/Library/Library.csproj",
+  "expectedPackageFiles": [
+    "/Users/liv-dduclo4-lt/.nuget/packages/microsoft.aspnetcore.openapi/10.0.5/microsoft.aspnetcore.openapi.10.0.5.nupkg.sha512",
+    "/Users/liv-dduclo4-lt/.nuget/packages/microsoft.entityframeworkcore/10.0.7/microsoft.entityframeworkcore.10.0.7.nupkg.sha512",
+    "/Users/liv-dduclo4-lt/.nuget/packages/microsoft.entityframeworkcore.abstractions/10.0.7/microsoft.entityframeworkcore.abstractions.10.0.7.nupkg.sha512",
+    "/Users/liv-dduclo4-lt/.nuget/packages/microsoft.entityframeworkcore.analyzers/10.0.7/microsoft.entityframeworkcore.analyzers.10.0.7.nupkg.sha512",
+    "/Users/liv-dduclo4-lt/.nuget/packages/microsoft.entityframeworkcore.inmemory/10.0.7/microsoft.entityframeworkcore.inmemory.10.0.7.nupkg.sha512",
+    "/Users/liv-dduclo4-lt/.nuget/packages/microsoft.openapi/2.0.0/microsoft.openapi.2.0.0.nupkg.sha512",
+    "/Users/liv-dduclo4-lt/.nuget/packages/scalar.aspnetcore/2.14.9/scalar.aspnetcore.2.14.9.nupkg.sha512"
+  ],
+  "logs": []
+}
